@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Manrope', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.brand-heading {
+  font-family: 'DM Serif Display', serif;
+}
+
+.desc-font {
+  font-family: 'Quicksand', sans-serif;
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+.anim-rise {
+  animation: riseIn 0.65s ease both;
+}
+
+.anim-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.anim-delay-2 {
+  animation-delay: 0.2s;
+}
+
+.anim-delay-3 {
+  animation-delay: 0.3s;
+}
+
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.hover-zoom {
+  transition: transform 0.35s ease;
+}
+
+.hover-zoom:hover {
+  transform: scale(1.04);
+}
+
+.soft-pulse {
+  animation: softPulse 5s ease-in-out infinite;
+}
